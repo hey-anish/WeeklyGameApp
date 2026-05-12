@@ -1,0 +1,336 @@
+body {
+  margin: 0;
+  background: #0f1117;
+  color: white;
+  font-family: Arial;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #4ade80;
+}
+
+.topbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #4ade80;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1e2333;
+  padding: 15px;
+  border-radius: 10px;
+  min-width: 220px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #181c27;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #2a3045;
+  text-align: center;
+}
+
+.positive {
+  color: #4ade80;
+}
+
+.negative {
+  color: #f87171;
+}
+
+.audit {
+  margin-top: 30px;
+}
+
+.auditRow {
+  display: flex;
+  justify-content: space-between;
+  background: #1e2333;
+  margin-bottom: 6px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.loading {
+  padding: 40px;
+  color: white;
+}
+.settings {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.settings label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #ccc;
+  font-size: 13px;
+}
+
+.balanceBox {
+  background: #181c27;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.balanceGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.balanceGrid div {
+  background: #1e2333;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.balanceGrid span {
+  display: block;
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.rowButtons {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.delete {
+  background: #f87171;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.readonly {
+  color: #facc15;
+  font-weight: bold;
+}
+
+.admin {
+  color: #4ade80;
+  font-weight: bold;
+}
+.settlements {
+  margin-top: 30px;
+}
+
+.settlementCard {
+  background: #181c27;
+  border: 1px solid #2a3045;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.settlementCard h3 {
+  color: #facc15;
+  margin-top: 0;
+}
+
+.settlementCard h4 {
+  margin-bottom: 8px;
+  color: #4ade80;
+}
+
+.settlementCard ul {
+  margin-left: 20px;
+}
+.settlements {
+  margin-top: 30px;
+}
+
+.settlementCard {
+  background: #181c27;
+  border: 1px solid #2a3045;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.settlementCard h3 {
+  color: #facc15;
+  margin-top: 0;
+}
+
+.settlementCard table {
+  margin-top: 10px;
+}
+
+.settlementCard th,
+.settlementCard td {
+  padding: 10px;
+  border-bottom: 1px solid #2a3045;
+  text-align: center;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.readonly {
+  color: #facc15;
+  font-weight: bold;
+}
+
+.admin {
+  color: #4ade80;
+  font-weight: bold;
+}
+
+.settings {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.settings label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #ccc;
+  font-size: 13px;
+}
+
+.balanceBox {
+  background: #181c27;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.balanceGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.balanceGrid div {
+  background: #1e2333;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.balanceGrid span {
+  display: block;
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.rowButtons {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.delete {
+  background: #f87171;
+}
+
+.loading {
+  padding: 40px;
+  color: white;
+}
+.matrixWrap {
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+.settlementMatrix {
+  min-width: 700px;
+}
+
+.settlementMatrix th,
+.settlementMatrix td {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.settlementMatrix small {
+  color: #aaa;
+  font-size: 11px;
+}
+
+.mutedCell {
+  color: #777;
+}
+
+.matrixWrap {
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+.settlementMatrix {
+  min-width: 700px;
+}
+
+.settlementMatrix th,
+.settlementMatrix td {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.settlementMatrix small {
+  color: #aaa;
+  font-size: 11px;
+}
+
+.mutedCell {
+  color: #777;
+}
+
+.hintText {
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
